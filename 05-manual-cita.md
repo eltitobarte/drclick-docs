@@ -63,14 +63,14 @@ despliega un menú con las opciones disponibles.
 
 ![Menú desplegable con las seis especialidades disponibles](assets/05-cita-desplegable.png)
 
-**Especialidades disponibles en modo *especialista*:**
+**Especialidades disponibles (modo especialista):**
 
 | Especialidad | Especialidad | Especialidad |
 | --- | --- | --- |
 | Cardiología | Dermatología | Medicina interna |
 | Neurología | Pediatría | Traumatología |
 
-**Médicos disponibles en modo *médico*:**
+**Médicos disponibles (modo médico):**
 
 * Dr. Alejandro García
 * Dra. Lucía Fernández

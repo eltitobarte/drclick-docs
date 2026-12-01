@@ -23,3 +23,4 @@
 
 * [Estructura de la interfaz y de la información](09-arquitectura.md)
 * [Conclusiones y trabajo futuro](10-conclusiones.md)
+* [Empaquetado y distribución (.jar y .exe)](11-empaquetado.md)
